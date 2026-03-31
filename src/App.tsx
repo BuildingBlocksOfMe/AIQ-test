@@ -1,4 +1,5 @@
 import React from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { LanguageProvider } from './i18n/LanguageContext';
 import { TestProvider, useTest } from './contexts/TestContext';
 import { StartScreen } from './components/StartScreen';
@@ -28,6 +29,7 @@ function App() {
     <LanguageProvider>
       <TestProvider>
         <AppContent />
+        <Analytics />
       </TestProvider>
     </LanguageProvider>
   );
